@@ -31,5 +31,4 @@ Mining would automatically start
 * [Mining](https://github.com/anyTV/freedom-crypto-miner/wiki/Mining)
 * [Configuration](https://github.com/anyTV/freedom-crypto-miner/wiki/Configuration)
 * [Benchmarking](https://github.com/anyTV/freedom-crypto-miner/wiki/Benchmarking)
-* [Estimated Earnings](https://github.com/anyTV/freedom-crypto-miner/wiki/Estimated-Earnings)
-
+* [Estimated Earnings](https://github.com/anyTV/freedom-crypto-miner/wiki/Estimated-Earnings)
