@@ -17,20 +17,19 @@ Start mining when idle doesn't really work well atm
 ## Installation
 1. You would see this screen the first time you install the app, don't worry, we're still working on signing the binary
 
-* ![](https://lh5.googleusercontent.com/SB4xh94MZEiJpIWJMcyahaPosBdf0OoXddSQPmU0_aFiShZIKa7ejgaH2aVmvWBkApfQAQfGelg5NjSFIyEi=w2736-h1564)
+* ![](https://lh6.googleusercontent.com/Ns8lY7jl9EkML3ziveAc_qFWPRYm34PPS2nlS6a4eOFKRO31lhNGMUFFD5mryFkxOyRF9Vu_pq7T-Q=w2736-h1564)
 
 * Click on More Info
-* ![](https://lh5.googleusercontent.com/Q7mtIQ0cPSa_9tWakpeOm7pIFkpTedFpo8VW1XEvMJgM4iYAUu_dLAbtcCjxXQdoPWWW_mHIKsMYqxX2KLj0=w2736-h1564)
+* ![](https://lh6.googleusercontent.com/AgKoW3Wn0lxWs2AB9tmQ0vL8fPEXbZPORzPhnOnnso7MHlx6hUNNR1VvLdFaYHtdiHCseAiqto8GiA=w2736-h1564)
 * Click on Run anyway
 Wait till the installation is completed
 Accept the terms and condition (Ignore the fact that it is for Content ID)
 
 Mining would automatically start
 # Features
-* Freedom! Accounts
-* Mining
-* Logging
-* About
-* Benchmarking
-* Estimated Earnings
+* [Freedom! Accounts](https://github.com/anyTV/freedom-crypto-miner/wiki/Freedom!-Accounts)
+* [Mining](https://github.com/anyTV/freedom-crypto-miner/wiki/Mining)
+* [Configuration](https://github.com/anyTV/freedom-crypto-miner/wiki/Configuration)
+* [Benchmarking](https://github.com/anyTV/freedom-crypto-miner/wiki/Benchmarking)
+* [Estimated Earnings](https://github.com/anyTV/freedom-crypto-miner/wiki/Estimated-Earnings)
 
