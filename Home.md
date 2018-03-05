@@ -1,1 +1,36 @@
-#Welcome to the Freedom Crypto Miner wiki!
+# Welcome to the Freedom Crypto Miner wiki!
+
+## Purpose
+Create a simple Nicehash clone to provide Freedom user a way to make off-youtube money.
+
+## Introduction
+The miner installs an electron app that allows user to mine cryptocurrency using their own computer. The miner is linked with user's Freedom account for simple payment processing.
+
+The latest release of the app can be found [https://github.com/anyTV/freedom-crypto-miner/releases](here)
+## Limitations
+You must have an active internet connection to mine
+Only supports Windows at the moment
+You must have a proper GPU to participate in this beta
+Nvidia or AMD
+Currently only mines Zcash, connecting to https://zcash.flypool.org/
+Start mining when idle doesn't really work well atm
+## Installation
+1. You would see this screen the first time you install the app, don't worry, we're still working on signing the binary
+
+* ![](https://lh5.googleusercontent.com/SB4xh94MZEiJpIWJMcyahaPosBdf0OoXddSQPmU0_aFiShZIKa7ejgaH2aVmvWBkApfQAQfGelg5NjSFIyEi=w2736-h1564)
+
+* Click on More Info
+* ![](https://lh5.googleusercontent.com/Q7mtIQ0cPSa_9tWakpeOm7pIFkpTedFpo8VW1XEvMJgM4iYAUu_dLAbtcCjxXQdoPWWW_mHIKsMYqxX2KLj0=w2736-h1564)
+* Click on Run anyway
+Wait till the installation is completed
+Accept the terms and condition (Ignore the fact that it is for Content ID)
+
+Mining would automatically start
+# Features
+* Freedom! Accounts
+* Mining
+* Logging
+* About
+* Benchmarking
+* Estimated Earnings
+
