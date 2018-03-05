@@ -17,10 +17,10 @@ Start mining when idle doesn't really work well atm
 ## Installation
 1. You would see this screen the first time you install the app, don't worry, we're still working on signing the binary
 
-* ![](https://lh6.googleusercontent.com/Ns8lY7jl9EkML3ziveAc_qFWPRYm34PPS2nlS6a4eOFKRO31lhNGMUFFD5mryFkxOyRF9Vu_pq7T-Q=w2736-h1564)
+* ![](https://github.com/anyTV/freedom-crypto-miner/blob/master/images/home1.png)
 
 * Click on More Info
-* ![](https://lh6.googleusercontent.com/AgKoW3Wn0lxWs2AB9tmQ0vL8fPEXbZPORzPhnOnnso7MHlx6hUNNR1VvLdFaYHtdiHCseAiqto8GiA=w2736-h1564)
+* ![](https://github.com/anyTV/freedom-crypto-miner/blob/master/images/home2.png)
 * Click on Run anyway
 Wait till the installation is completed
 Accept the terms and condition (Ignore the fact that it is for Content ID)
