@@ -8,12 +8,17 @@ The miner installs an electron app that allows user to mine cryptocurrency using
 
 The latest release of the app can be found [https://github.com/anyTV/freedom-crypto-miner/releases](here)
 ## Limitations
-You must have an active internet connection to mine
-Only supports Windows at the moment
-You must have a proper GPU to participate in this beta
-Nvidia or AMD
-Currently only mines Zcash, connecting to https://zcash.flypool.org/
-Start mining when idle doesn't really work well atm
+* You must have an active internet connection to mine
+* Only supports Windows at the moment
+* You must have a proper GPU to participate in this beta (Nvidia or AMD)
+* Currently only mines Zcash, connecting to https://zcash.flypool.org/
+* Start mining when idle doesn't really work well atm
+## What's coming soon:
+* Keep your mined crypto currency (instead of cash-out)
+* Instant cash-out button
+* Support multiple crypto currencies
+* Support CPU mining
+* Support Linux and Mac in addition to Windows
 ## Installation
 1. You would see this screen the first time you install the app, don't worry, we're still working on signing the binary
 
